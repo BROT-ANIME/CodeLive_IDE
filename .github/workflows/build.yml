@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unzip Project
-        run: unzip -o CodeLive_IDE_Android_GitHubReady.zip
+        run: unzip -o *.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
